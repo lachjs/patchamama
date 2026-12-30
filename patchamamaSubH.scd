@@ -8,7 +8,7 @@ MIDIClient.init;
 MIDIIn.connectAll;
 
 // es MIDIOut(2);
-m = MIDIOut(2);
+m = MIDIOut(0);
 
 z = ();
 w = ();
@@ -18,7 +18,7 @@ w = ();
 
 ~fundamental = 36.midicps; // DO
 
-~harmonyx = Object.readArchive(~path.drop(-5) ++ "harmonyxABC.dict");
+~harmonyx = Object.readArchive(~path ++ "/harmonyxABC.dict");
 ~pitches = List.newUsing(~harmonyx[0].harm);
 //~fund = 64.midicps; // E4!!!
 
