@@ -120,7 +120,7 @@ x = ~makeTn.value(~nT, ~tonics);
 		Prand(~hdurs, inf),
 		Pwhite(4,12)).asStream,
 	Pxrand(~hdurs, inf).asStream,
-	PdurStutter(Prand((4..11), inf),
+	Psubdivide(Prand((4..11), inf),
 		Pxrand( (~hdurs *3)++ (~hdurs * 5), inf)).asStream,
 	Pxrand([1/8,1/5,1/6, 1/71/2]*10, inf).asStream,
 	Pwrand([1,0.5, 0.25], [0.55, 0.3, 0.15], inf).asStream,
