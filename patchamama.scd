@@ -13,7 +13,7 @@ w = ();
 
 ~fundamental = 98;
 
-~harmonyx = Object.readArchive(~path.drop(-5) ++ "harmonyxABC.dict");
+~harmonyx = Object.readArchive(~path ++ "/harmonyxABC.dict");
 ~pitches = List.newUsing(~harmonyx[0].harm);
 //~fund = 64.midicps; // E4!!!
 
